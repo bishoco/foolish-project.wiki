@@ -18,4 +18,7 @@
 ***
 
 **Story 3:** As a user of the website as I am reading a article, I need to see stock ticker symbols so that I shall know I am reading a business website
-* 
+* There are 3 stock ticker symbols listed
+* Each stock ticker should list the image, name, stock exchange and symbol
+* Each stock ticker should list the price, change in value and percentage change
+* There is a button below the Stock Quotes sidebar that, when clicked, will shuffle the order of the stock quote items
