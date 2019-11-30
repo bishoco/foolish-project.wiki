@@ -23,6 +23,8 @@
 * Each stock ticker should list the price, change in value and percentage change
 * There is a button below the Stock Quotes sidebar that, when clicked, will shuffle the order of the stock quote items
 
+***
+
 **Story 4:** As a user of the website I shall be able to enter comments on an article that I am reading so that the internet shall benefit from my prodigious wisdom
 * There is an field to enter an anonymous comment on the article
 * There is a button to press to submit a comment once it is crafted
