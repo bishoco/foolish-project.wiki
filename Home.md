@@ -1,1 +1,37 @@
-Welcome to the foolish-project wiki!
+**Story 1:** As a user of the website I would like to see a home page with a list of articles so that I may read the fine content your website creates.
+
+**Acceptance Criteria**
+* There is a main article prominently displayed on the page
+* There are three random articles displayed on the page less prominently than the main article
+* None of the three random articles should be the main article
+* The headline of each article should link to the article page
+* The author, date and summary are listed for each article
+* The picture is displayed for each article
+
+***
+
+**Story 2:** As a user of the website when I click on an article I shall see the full article so that I may peruse it at my leisure
+
+**Acceptance Criteria**
+* The author, date and summary are listed for each article
+* The picture is displayed for each article
+* The main content of the article is displayed with all formatting properly working
+
+***
+
+**Story 3:** As a user of the website as I am reading a article, I need to see stock ticker symbols so that I shall know I am reading a business website
+
+**Acceptance Criteria**
+* There are 3 stock ticker symbols listed
+* Each stock ticker should list the image, name, stock exchange and symbol
+* Each stock ticker should list the price, change in value and percentage change
+* There is a button below the Stock Quotes sidebar that, when clicked, will shuffle the order of the stock quote items
+
+***
+
+**Story 4:** As a user of the website I shall be able to enter comments on an article that I am reading so that the internet shall benefit from my prodigious wisdom
+
+**Acceptance Criteria**
+* There is an field to enter an anonymous comment on the article
+* There is a button to press to submit a comment once it is crafted
+* There is a list of existing comments on the article
