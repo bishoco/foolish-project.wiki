@@ -1,7 +1,7 @@
 **Story 1:** As a user of the website I would like to see a home page with a list of articles so that I may read the fine content your website creates.
 
 **Acceptance Criteria**
-* There is a main article prominently displayed on the page
+* There is a main article prominently displayed on the page. (Technical requirement: The main article should be the first one with slug=10-promise)
 * There are three random articles displayed on the page less prominently than the main article
 * None of the three random articles should be the main article
 * The headline of each article should link to the article page
