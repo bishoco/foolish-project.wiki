@@ -5,7 +5,7 @@
 * There are three random articles displayed on the page less prominently than the main article
 * None of the three random articles should be the main article
 * The headline of each article should link to the article page
-* The author, date and summary are listed for each article
+* The author, date and summary are listed for the main article
 * The picture is displayed for each article
 
 ***
