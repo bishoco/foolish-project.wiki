@@ -14,7 +14,6 @@
 
 **Acceptance Criteria**
 * The author, date and summary are listed for each article
-* The picture is displayed for each article
 * The main content of the article is displayed with all formatting properly working
 
 ***
