@@ -15,6 +15,7 @@
 **Acceptance Criteria**
 * The author, date and summary are listed for each article
 * The main content of the article is displayed with all formatting properly working
+* There is a list of article headlines so that the user can see headlines for other articles.
 
 ***
 
