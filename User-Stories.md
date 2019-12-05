@@ -8,8 +8,6 @@
 * The author, date and summary are listed for the main article
 * The picture is displayed for each article
 
-***
-
 **Story 2:** As a user of the website when I click on an article I shall see the full article so that I may peruse it at my leisure
 
 **Acceptance Criteria**
