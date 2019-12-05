@@ -35,3 +35,11 @@
 * There is an field to enter an anonymous comment on the article
 * There is a button to press to submit a comment once it is crafted
 * There is a list of existing comments on the article
+* The user is prompted when the comments field is blank and they try to submit
+
+**Story 5:** As a user of the website, I need to be able to search for articles so that I can find articles quickly
+
+**Acceptance Criteria**
+* There is a search field in the top tool bar
+* The user is prompted when the search field is blank and they try to search
+* When the user enters a search term they are taken to a results page
